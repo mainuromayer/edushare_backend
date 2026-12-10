@@ -1,0 +1,42 @@
+#country-code {
+    width: 80px;
+}
+
+#phone-floating {
+    width: calc(80% - 90px);
+}
+
+/* Slightly bolder typography across admin dashboard while preserving original design */
+body,
+p,
+span,
+td,
+li,
+a,
+input,
+select,
+textarea,
+small,
+.text-muted {
+    font-weight: 500;
+}
+
+label,
+.form-label,
+.col-form-label,
+th,
+.btn,
+.badge,
+.nav-link,
+.menu-title,
+.menu-item,
+.dropdown-item {
+    font-weight: 600;
+}
+
+h1, h2, h3, h4, h5, h6,
+.card-title,
+.content-header-title,
+.modal-title {
+    font-weight: 700;
+}

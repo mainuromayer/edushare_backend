@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 76" width="320" height="76" fill="none">
+  <defs>
+    <linearGradient id="edushare-badge-grad" x1="0" y1="54" x2="54" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="50%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <filter id="edushare-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#3B82F6" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g transform="translate(10, 11)" filter="url(#edushare-glow)">
+    <rect width="54" height="54" rx="14" fill="url(#edushare-badge-grad)"/>
+    <g transform="translate(13.5, 13.5) scale(1.125)" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+      <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+    </g>
+  </g>
+  <text x="78" y="37" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.5">
+    <tspan fill="#0F172A">Edu</tspan><tspan fill="#2563EB">Share</tspan>
+  </text>
+  <text x="78" y="59" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#64748B">Academic Resource Platform</text>
+</svg>
